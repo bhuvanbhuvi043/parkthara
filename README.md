@@ -6,6 +6,12 @@
 
 The repository contains the complete frontend, API, database schema/migration, upload handling, host and guest dashboards, administration tools, tests, build scripts and publishing workflows. Original contributions retain the owner's rights under [LICENSE.txt](LICENSE.txt); public visibility is not a general open-source grant. Third-party terms are recorded in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md), [ASSET-SOURCES.md](ASSET-SOURCES.md) and the bundled notices.
 
+## Licence and reuse
+
+Bhuvaneshwaran R reserves rights in protected original ParkThara material. You can view and fork this public repository under [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). For permission to reuse protected code, documentation or branding beyond those terms and applicable law, contact [the maintainer](https://github.com/bhuvanbhuvi043). See [the full notice](LICENSE.txt) for scope and third-party exceptions.
+
+The project claims no exclusive right to the idea of map-based parking or EV charging reservations. The [rights and operating permissions review](docs/IP-REVIEW.md) covers the brand, software, public disclosures and site permissions.
+
 ## Two published experiences
 
 | Address | What it runs |
@@ -33,7 +39,7 @@ The API checks identity, ownership, request origin and input validity. Quotes ar
 
 ## Name and rights
 
-ParkThara replaces the previous working name after the owner reported an existing domain using it. The 11 November 2026 web screening found no obvious exact-name parking competitor for ParkThara in the results reviewed. This is a working name, not official trademark, domain or company-name clearance. No trademark, copyright or patent application has been filed through this project. The [IP review](docs/IP-REVIEW.md) records the limits and remaining work; a code licence does not supply local parking permissions or business registrations.
+ParkThara is a working brand. The preliminary web search of 11 November 2026 did not establish trademark availability. No trademark, copyright or patent filing is recorded here. See the [review and remaining checks](docs/IP-REVIEW.md).
 
 ## Configuration
 

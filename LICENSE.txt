@@ -14,6 +14,16 @@ Public access to this repository is not, by itself, a general open-source
 licence to redistribute the project or operate an unauthorised commercial
 copy. GitHub's applicable platform terms and statutory rights still apply.
 
+GITHUB ACCESS AND PERMISSION REQUESTS
+GitHub users may view and fork this public repository under GitHub's
+applicable terms. For uses that require separate permission, contact
+the maintainer (bhuvanbhuvi043) with the files, intended use and scope
+of distribution. A public fork or an unanswered request does not grant
+permission to commercially deploy the protected ParkThara material.
+
+This notice makes no claim to exclusive ownership of the general idea
+of sharing parking spaces or offering EV charging through a marketplace.
+
 THIRD-PARTY MATERIAL
 This notice does not replace, restrict or revoke any rights granted under
 third-party licences. Dependencies, vendored components, fonts, photographs,

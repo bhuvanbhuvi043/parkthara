@@ -2,6 +2,15 @@
 
 Source review: **6–7 November 2026 (India)**; rebrand and publication update: **11 November 2026**. This is a preliminary source and rights review, not a legal clearance opinion, registration, patent search report or guarantee of non-infringement.
 
+## Scope update for parking, maps and EV charging
+
+**18 December 2026.** This update clarifies the published terms. The historical search dates below remain unchanged.
+
+- **Code and content.** The [proprietary notice](../LICENSE.txt) covers protected original contributions. Independently implementing a similar booking process is different from copying protected code, written material or artwork. Keep contributor agreements and dated authorship records.
+- **Public access.** [GitHub explains viewing and forking rights](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository). Treat published material as public even if visibility changes later. Keep unpublished technical designs, host records and private access instructions out of public issues and commits.
+- **Brand.** Include both parking and EV charging in the service description for a trademark review. Distinguish marketplace services from operating charging equipment. Search similar names and the logo before choosing filing classes.
+- **Inventions.** The project makes no patent claim over host-set prices, map discovery or separate reservation flows. For a specific new technical invention, record what was disclosed and when, and consult a patent agent before publishing additional technical details.
+
 ## Current decisions
 
 - The owner initially selected a private repository and subsequently authorised **public source publication on 10 November 2026** to enable GitHub Pages. Original ParkThara rights are retained; no MIT, Apache or other general open-source grant has been applied to those contributions.
@@ -68,6 +77,17 @@ See `ASSET-SOURCES.md`, `THIRD-PARTY-NOTICES.md`, `docs/dependency-licenses.json
 ## Business permissions remain a separate launch task
 
 A source-code licence is not an operating licence for every Indian city or property. Establish the operating entity and appropriate tax/payment arrangements, then confirm the permissions for each host, building association, landlord, access route and local use. No universal parking permission, insurance coverage, tax compliance, property consent or payment-provider approval is certified by this review. The current preview collects no payments, and real listings require owner submission and review.
+
+### Checks before accepting paid bookings
+
+| Activity | Evidence to review |
+| --- | --- |
+| Private parking | Confirm who controls the bay, who can authorise paying visitors and which property, association and local rules apply. Record access hours and the approved use. |
+| EV charging | Identify the operator, verify site authority and check applicable electricity supply terms, tariff, technical standards and installation safety with the relevant provider and qualified personnel. |
+| Driver-supplied portable charger | Verify the specific outlet and permitted use. Identify the required compatible charger. A photograph or a driver carrying a cable cannot establish suitability. |
+| Marketplace payments | Document who supplies the service, collects payment, issues invoices, handles cancellations and refunds, and pays the host. Review agreements and applicable tax and consumer obligations before activation. |
+
+The [Ministry of Power clarification](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200851&lang=1&reg=6) describes setting up EV charging stations as an unlicensed activity in India. That statement alone does not establish that a particular residential connection can support paid public charging. Record the applicable local review for each site.
 
 ## Completion record
 
